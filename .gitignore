@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.pyc
+*.bak
+.vscode/
+archive/
+data/tracking/pipeline_run.log
+
+# Gros binaires / caches / sorties lourdes
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.parquet
+*.zip
+results/
+data/raw/*.pt

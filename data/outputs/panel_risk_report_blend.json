@@ -1,0 +1,444 @@
+[
+  {
+    "ticker": "^GSPC",
+    "date": "2026-12-20",
+    "prob_stress": 0.397,
+    "prob_a1_ct": 0.3501,
+    "prob_a4": 0.4439,
+    "latent_norm": 7.9008,
+    "initial_stress": 0.9668,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.1534,
+        "p50_final": 0.178,
+        "p90_final": 0.2046
+      },
+      "Choc modéré": {
+        "p10_final": 0.5883,
+        "p50_final": 0.6333,
+        "p90_final": 0.6726
+      },
+      "Contagion forte": {
+        "p10_final": 1.679,
+        "p50_final": 1.7715,
+        "p90_final": 1.8651
+      }
+    }
+  },
+  {
+    "ticker": "XLE",
+    "date": "2026-12-20",
+    "prob_stress": 0.5315,
+    "prob_a1_ct": 0.5086,
+    "prob_a4": 0.5543,
+    "latent_norm": 5.7416,
+    "initial_stress": 1.1566,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.1878,
+        "p50_final": 0.213,
+        "p90_final": 0.2394
+      },
+      "Choc modéré": {
+        "p10_final": 0.67,
+        "p50_final": 0.715,
+        "p90_final": 0.7544
+      },
+      "Contagion forte": {
+        "p10_final": 1.8688,
+        "p50_final": 1.9613,
+        "p90_final": 2.0549
+      }
+    }
+  },
+  {
+    "ticker": "XLF",
+    "date": "2026-12-20",
+    "prob_stress": 0.2483,
+    "prob_a1_ct": 0.2865,
+    "prob_a4": 0.2101,
+    "latent_norm": 6.0945,
+    "initial_stress": 0.6469,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.0998,
+        "p50_final": 0.1224,
+        "p90_final": 0.1465
+      },
+      "Choc modéré": {
+        "p10_final": 0.4506,
+        "p50_final": 0.4956,
+        "p90_final": 0.535
+      },
+      "Contagion forte": {
+        "p10_final": 1.3591,
+        "p50_final": 1.4516,
+        "p90_final": 1.5452
+      }
+    }
+  },
+  {
+    "ticker": "XLK",
+    "date": "2026-12-20",
+    "prob_stress": 0.8033,
+    "prob_a1_ct": 0.7282,
+    "prob_a4": 0.8784,
+    "latent_norm": 17.6323,
+    "initial_stress": 1.939,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.3321,
+        "p50_final": 0.3578,
+        "p90_final": 0.3843
+      },
+      "Choc modéré": {
+        "p10_final": 1.0068,
+        "p50_final": 1.0517,
+        "p90_final": 1.0911
+      },
+      "Contagion forte": {
+        "p10_final": 2.6512,
+        "p50_final": 2.7437,
+        "p90_final": 2.8372
+      }
+    }
+  },
+  {
+    "ticker": "XLV",
+    "date": "2026-12-20",
+    "prob_stress": 0.3723,
+    "prob_a1_ct": 0.2959,
+    "prob_a4": 0.4488,
+    "latent_norm": 13.8914,
+    "initial_stress": 1.0917,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.176,
+        "p50_final": 0.201,
+        "p90_final": 0.2273
+      },
+      "Choc modéré": {
+        "p10_final": 0.6421,
+        "p50_final": 0.687,
+        "p90_final": 0.7264
+      },
+      "Contagion forte": {
+        "p10_final": 1.8039,
+        "p50_final": 1.8964,
+        "p90_final": 1.99
+      }
+    }
+  },
+  {
+    "ticker": "EEM",
+    "date": "2026-12-20",
+    "prob_stress": 0.5563,
+    "prob_a1_ct": 0.5216,
+    "prob_a4": 0.5909,
+    "latent_norm": 8.6367,
+    "initial_stress": 1.2802,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.2101,
+        "p50_final": 0.2358,
+        "p90_final": 0.2623
+      },
+      "Choc modéré": {
+        "p10_final": 0.7232,
+        "p50_final": 0.7682,
+        "p90_final": 0.8076
+      },
+      "Contagion forte": {
+        "p10_final": 1.9924,
+        "p50_final": 2.0849,
+        "p90_final": 2.1785
+      }
+    }
+  },
+  {
+    "ticker": "TLT",
+    "date": "2026-12-20",
+    "prob_stress": 0.1853,
+    "prob_a1_ct": 0.1589,
+    "prob_a4": 0.2116,
+    "latent_norm": 6.2005,
+    "initial_stress": 0.5335,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.0836,
+        "p50_final": 0.1045,
+        "p90_final": 0.1276
+      },
+      "Choc modéré": {
+        "p10_final": 0.4018,
+        "p50_final": 0.4467,
+        "p90_final": 0.4861
+      },
+      "Contagion forte": {
+        "p10_final": 1.2457,
+        "p50_final": 1.3382,
+        "p90_final": 1.4317
+      }
+    }
+  },
+  {
+    "ticker": "GLD",
+    "date": "2026-12-20",
+    "prob_stress": 0.4686,
+    "prob_a1_ct": 0.3971,
+    "prob_a4": 0.5401,
+    "latent_norm": 7.0878,
+    "initial_stress": 1.0631,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.1709,
+        "p50_final": 0.1957,
+        "p90_final": 0.222
+      },
+      "Choc modéré": {
+        "p10_final": 0.6298,
+        "p50_final": 0.6747,
+        "p90_final": 0.7141
+      },
+      "Contagion forte": {
+        "p10_final": 1.7754,
+        "p50_final": 1.8679,
+        "p90_final": 1.9614
+      }
+    }
+  },
+  {
+    "ticker": "HYG",
+    "date": "2026-12-20",
+    "prob_stress": 0.168,
+    "prob_a1_ct": 0.1576,
+    "prob_a4": 0.1784,
+    "latent_norm": 6.5619,
+    "initial_stress": 0.5023,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.08,
+        "p50_final": 0.1001,
+        "p90_final": 0.1226
+      },
+      "Choc modéré": {
+        "p10_final": 0.3884,
+        "p50_final": 0.4333,
+        "p90_final": 0.4727
+      },
+      "Contagion forte": {
+        "p10_final": 1.2146,
+        "p50_final": 1.3071,
+        "p90_final": 1.4006
+      }
+    }
+  },
+  {
+    "ticker": "XLI",
+    "date": "2026-12-20",
+    "prob_stress": 0.3534,
+    "prob_a1_ct": 0.3576,
+    "prob_a4": 0.3493,
+    "latent_norm": 6.5051,
+    "initial_stress": 0.8362,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.1301,
+        "p50_final": 0.1553,
+        "p90_final": 0.1806
+      },
+      "Choc modéré": {
+        "p10_final": 0.5321,
+        "p50_final": 0.577,
+        "p90_final": 0.6164
+      },
+      "Contagion forte": {
+        "p10_final": 1.5484,
+        "p50_final": 1.6409,
+        "p90_final": 1.7345
+      }
+    }
+  },
+  {
+    "ticker": "XLP",
+    "date": "2026-12-20",
+    "prob_stress": 0.2706,
+    "prob_a1_ct": 0.2645,
+    "prob_a4": 0.2766,
+    "latent_norm": 7.1697,
+    "initial_stress": 0.7101,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.1095,
+        "p50_final": 0.1331,
+        "p90_final": 0.1577
+      },
+      "Choc modéré": {
+        "p10_final": 0.4778,
+        "p50_final": 0.5228,
+        "p90_final": 0.5622
+      },
+      "Contagion forte": {
+        "p10_final": 1.4223,
+        "p50_final": 1.5148,
+        "p90_final": 1.6084
+      }
+    }
+  },
+  {
+    "ticker": "XLU",
+    "date": "2026-12-20",
+    "prob_stress": 0.269,
+    "prob_a1_ct": 0.2399,
+    "prob_a4": 0.298,
+    "latent_norm": 6.7542,
+    "initial_stress": 0.6893,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.1061,
+        "p50_final": 0.1295,
+        "p90_final": 0.1541
+      },
+      "Choc modéré": {
+        "p10_final": 0.4688,
+        "p50_final": 0.5138,
+        "p90_final": 0.5532
+      },
+      "Contagion forte": {
+        "p10_final": 1.4015,
+        "p50_final": 1.494,
+        "p90_final": 1.5876
+      }
+    }
+  },
+  {
+    "ticker": "XLY",
+    "date": "2026-12-20",
+    "prob_stress": 0.3447,
+    "prob_a1_ct": 0.3695,
+    "prob_a4": 0.3198,
+    "latent_norm": 5.3884,
+    "initial_stress": 0.8204,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.1274,
+        "p50_final": 0.1525,
+        "p90_final": 0.1777
+      },
+      "Choc modéré": {
+        "p10_final": 0.5253,
+        "p50_final": 0.5703,
+        "p90_final": 0.6097
+      },
+      "Contagion forte": {
+        "p10_final": 1.5326,
+        "p50_final": 1.6251,
+        "p90_final": 1.7187
+      }
+    }
+  },
+  {
+    "ticker": "^FCHI",
+    "date": "2026-12-20",
+    "prob_stress": 0.2861,
+    "prob_a1_ct": 0.3106,
+    "prob_a4": 0.2616,
+    "latent_norm": 5.9867,
+    "initial_stress": 0.7149,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.1102,
+        "p50_final": 0.1339,
+        "p90_final": 0.1586
+      },
+      "Choc modéré": {
+        "p10_final": 0.4799,
+        "p50_final": 0.5249,
+        "p90_final": 0.5642
+      },
+      "Contagion forte": {
+        "p10_final": 1.4272,
+        "p50_final": 1.5197,
+        "p90_final": 1.6132
+      }
+    }
+  },
+  {
+    "ticker": "^N225",
+    "date": "2026-12-20",
+    "prob_stress": 0.5468,
+    "prob_a1_ct": 0.5028,
+    "prob_a4": 0.5908,
+    "latent_norm": 10.2257,
+    "initial_stress": 1.3138,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.2163,
+        "p50_final": 0.242,
+        "p90_final": 0.2685
+      },
+      "Choc modéré": {
+        "p10_final": 0.7377,
+        "p50_final": 0.7826,
+        "p90_final": 0.822
+      },
+      "Contagion forte": {
+        "p10_final": 2.026,
+        "p50_final": 2.1185,
+        "p90_final": 2.2121
+      }
+    }
+  },
+  {
+    "ticker": "USO",
+    "date": "2026-12-20",
+    "prob_stress": 0.4569,
+    "prob_a1_ct": 0.3871,
+    "prob_a4": 0.5268,
+    "latent_norm": 16.2662,
+    "initial_stress": 1.2913,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.2121,
+        "p50_final": 0.2378,
+        "p90_final": 0.2643
+      },
+      "Choc modéré": {
+        "p10_final": 0.728,
+        "p50_final": 0.773,
+        "p90_final": 0.8124
+      },
+      "Contagion forte": {
+        "p10_final": 2.0035,
+        "p50_final": 2.096,
+        "p90_final": 2.1896
+      }
+    }
+  },
+  {
+    "ticker": "SLV",
+    "date": "2026-12-20",
+    "prob_stress": 0.7269,
+    "prob_a1_ct": 0.689,
+    "prob_a4": 0.7648,
+    "latent_norm": 7.9143,
+    "initial_stress": 1.5611,
+    "scenarios": {
+      "Calme": {
+        "p10_final": 0.2621,
+        "p50_final": 0.2878,
+        "p90_final": 0.3143
+      },
+      "Choc modéré": {
+        "p10_final": 0.8441,
+        "p50_final": 0.8891,
+        "p90_final": 0.9285
+      },
+      "Contagion forte": {
+        "p10_final": 2.2734,
+        "p50_final": 2.3658,
+        "p90_final": 2.4594
+      }
+    }
+  }
+]
