@@ -93,6 +93,7 @@ def main() -> int:
 
     log_lines.append(f"[SEAL] Date={sig_date} | brief_sha256={seal_row['sha256_brief'].iloc[0][:16]}...")
     write_log(log_lines)
+    run_step("git_timestamp.py", log_lines)
     print(f"[OK] Pod US scelle au {sig_date} -> {SEAL_CSV}")
     return 0
 
@@ -105,3 +106,4 @@ def write_log(lines: list[str]) -> None:
 
 if __name__ == "__main__":
     sys.exit(main())
+
